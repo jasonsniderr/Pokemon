@@ -16,6 +16,11 @@
 			path = pokemon.project;
 			sourceTree = "<group>";
 		};
+		767A4B572E8AE08C0073DD99 /* Model */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Model;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,6 +39,7 @@
 			children = (
 				767A4B4B2E8ADCB70073DD99 /* pokemon.project */,
 				767A4B4A2E8ADCB70073DD99 /* Products */,
+				767A4B572E8AE08C0073DD99 /* Model */,
 			);
 			sourceTree = "<group>";
 		};
@@ -62,6 +68,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				767A4B4B2E8ADCB70073DD99 /* pokemon.project */,
+				767A4B572E8AE08C0073DD99 /* Model */,
 			);
 			name = pokemon.project;
 			packageProductDependencies = (
